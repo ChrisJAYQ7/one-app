@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>ONE by Tânia Rocha</title>
+  <rect width="64" height="64" rx="14" fill="#0A0A0B"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="rgba(201,173,131,0.4)" stroke-width="1.2"/>
+  <svg x="16" y="10" width="32" height="44" viewBox="584 80 174 340">
+    <defs>
+      <linearGradient id="favGoldN" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#E8D5B3"/>
+        <stop offset="50%" stop-color="#C9AD83"/>
+        <stop offset="100%" stop-color="#A88758"/>
+      </linearGradient>
+    </defs>
+    <path fill="url(#favGoldN)" d="M 587.25 82.5 L 586.5 83.25 L 586.5 416.25 L 587.25 417 L 592.5 417 L 593.25 416.25 L 594 417 L 594.75 416.25 L 594.75 231.75 L 595.5 231 L 624.75 265.5 L 627.75 270 L 632.25 274.5 L 638.25 282.75 L 657 304.5 L 663 312.75 L 678 330 L 681 334.5 L 695.25 351 L 701.25 359.25 L 705.75 363.75 L 711.75 372 L 716.25 376.5 L 736.5 402 L 744.75 411 L 749.25 417 L 754.5 417 L 755.25 416.25 L 755.25 347.25 L 750.75 342.75 L 747.75 338.25 L 729 316.5 L 726 312 L 677.25 253.5 L 667.5 243 L 663.75 237.75 L 615.75 183 L 611.25 177 L 594.75 159 L 594.75 83.25 L 594 82.5 Z"/>
+  </svg>
+</svg>
+
