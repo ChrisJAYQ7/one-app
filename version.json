@@ -1,0 +1,10 @@
+{
+  "version": "1.2.0",
+  "date": "2026-12-04",
+  "notes": [
+    "Version portable : les données voyagent sur la clé USB",
+    "Sauvegarde automatique quotidienne (iCloud Drive, clé USB ou dossier au choix)",
+    "Avertissement quand une nouvelle version est disponible"
+  ],
+  "downloadUrl": "https://github.com/ChrisJAYQ7/one-app/releases/latest"
+}
