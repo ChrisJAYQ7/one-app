@@ -1,1 +1,12 @@
-{"version": "1.3.0", "date": "2026-12-04", "notes": ["Données chiffrées avec votre mot de passe (PC et clé USB)", "Sur un autre PC, la clé USB demande le mot de passe pour ouvrir les données", "Modes d'emploi mis à jour"], "downloadUrl": "https://github.com/ChrisJAYQ7/one-app/releases/latest"}
+{
+  "version": "1.4.0",
+  "date": "2026-12-11",
+  "notes": [
+    "Fiche bien complète, 22 types de biens, 38 équipements, registre des mandats",
+    "Éditions PDF en FR/EN/DE/PT : fiche vitrine, bon de visite, mandat, offre d'achat, avenant",
+    "Pièces du dossier (PDF, scans) dans chaque bien",
+    "Contacts : RGPD, langue, adresse, alerte doublon et fusion de fiches",
+    "Export Excel, bouton Aide et bulles d'explication"
+  ],
+  "downloadUrl": "https://github.com/ChrisJAYQ7/one-app/releases/latest"
+}
