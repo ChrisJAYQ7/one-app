@@ -3,7 +3,7 @@
  * Les fichiers de l'application sont gardés en cache ; les données restent dans IndexedDB.
  * Page d'accueil : réseau d'abord (pour recevoir les mises à jour), cache si pas de réseau.
  */
-const CACHE = 'one-app-v1';
+const CACHE = 'one-app-v2';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -38,18 +38,20 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Fichiers versionnés (assets/…-hash.js) et images : cache d'abord.
+  // Fichiers versionnés (assets/…-hash.js) : cache d'abord (leur nom change à chaque version).
+  // Tout le reste (modes d'emploi PDF, images, manifeste) : réseau d'abord, cache si hors ligne,
+  // pour que les mises à jour arrivent toujours.
+  const hashed = new URL(request.url).pathname.includes('/assets/');
+  const save = (response) => {
+    if (response.ok) {
+      const copy = response.clone();
+      caches.open(CACHE).then((cache) => cache.put(request, copy));
+    }
+    return response;
+  };
   event.respondWith(
-    caches.match(request).then(
-      (cached) =>
-        cached ||
-        fetch(request).then((response) => {
-          if (response.ok) {
-            const copy = response.clone();
-            caches.open(CACHE).then((cache) => cache.put(request, copy));
-          }
-          return response;
-        })
-    )
+    hashed
+      ? caches.match(request).then((cached) => cached || fetch(request).then(save))
+      : fetch(request).then(save).catch(() => caches.match(request))
   );
 });

@@ -1,12 +1,17 @@
 {
-  "version": "1.4.0",
-  "date": "2026-12-11",
+  "version": "1.6.1",
+  "date": "2026-12-15",
   "notes": [
-    "Fiche bien complète, 22 types de biens, 38 équipements, registre des mandats",
-    "Éditions PDF en FR/EN/DE/PT : fiche vitrine, bon de visite, mandat, offre d'achat, avenant",
-    "Pièces du dossier (PDF, scans) dans chaque bien",
-    "Contacts : RGPD, langue, adresse, alerte doublon et fusion de fiches",
-    "Export Excel, bouton Aide et bulles d'explication"
+    "Modes d’emploi PC et iPhone entièrement refaits : chaque écran et chaque bouton expliqués, avec captures annotées",
+    "Travail hors connexion en mode serveur : modifications envoyées automatiquement au retour d’Internet",
+    "Fusion automatique appareil ↔ serveur dans les deux sens, sans jamais rien supprimer ; données de l'appareil intactes pendant la connexion",
+    "Site www.onebyrocha.lu : section de 3 biens en page d’accueil (choisis par la direction, remplacés automatiquement quand ils sont vendus) et page Nos biens (vendus en bas, mention « Vendu »), photos qui défilent",
+    "Photos HEIC (iPhone) et RAW d'appareil photo converties automatiquement, sur PC, Mac et iPhone",
+    "Réseaux sociaux : X (Twitter) ajouté, stories Instagram, Facebook et TikTok, publication sur tous les réseaux en une fois",
+    "Serveur de l'agence (OVH) : travail à plusieurs, en direct, sur les mêmes données",
+    "Comptes individuels : la direction voit tout (double authentification obligatoire), chaque agent uniquement ses biens",
+    "Gestion des comptes : création, désactivation, nouveau mot de passe, réattribution des biens",
+    "Version Mac (MacBook Apple Silicon)"
   ],
   "downloadUrl": "https://github.com/ChrisJAYQ7/one-app/releases/latest"
 }
