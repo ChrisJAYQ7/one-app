@@ -1,17 +1,17 @@
 {
-  "version": "1.6.1",
-  "date": "2026-12-15",
-  "notes": [
-    "Modes d’emploi PC et iPhone entièrement refaits : chaque écran et chaque bouton expliqués, avec captures annotées",
-    "Travail hors connexion en mode serveur : modifications envoyées automatiquement au retour d’Internet",
-    "Fusion automatique appareil ↔ serveur dans les deux sens, sans jamais rien supprimer ; données de l'appareil intactes pendant la connexion",
-    "Site www.onebyrocha.lu : section de 3 biens en page d’accueil (choisis par la direction, remplacés automatiquement quand ils sont vendus) et page Nos biens (vendus en bas, mention « Vendu »), photos qui défilent",
-    "Photos HEIC (iPhone) et RAW d'appareil photo converties automatiquement, sur PC, Mac et iPhone",
-    "Réseaux sociaux : X (Twitter) ajouté, stories Instagram, Facebook et TikTok, publication sur tous les réseaux en une fois",
-    "Serveur de l'agence (OVH) : travail à plusieurs, en direct, sur les mêmes données",
-    "Comptes individuels : la direction voit tout (double authentification obligatoire), chaque agent uniquement ses biens",
-    "Gestion des comptes : création, désactivation, nouveau mot de passe, réattribution des biens",
-    "Version Mac (MacBook Apple Silicon)"
-  ],
-  "downloadUrl": "https://github.com/ChrisJAYQ7/one-app/releases/latest"
+    "version":  "1.7.0",
+    "date":  "2026-12-15",
+    "notes":  [
+                  "Contacts : 4 statuts simples (Très actif, Actif, Pas intéressé, Affaire conclue), conversion automatique sans perte",
+                  "Fiche contact allégée hors acquéreurs, lien « En couple avec… » et recherche de contact au clavier partout, avec création sur place",
+                  "Biens : plusieurs propriétaires, « Chambres » au lieu de « Pièces », ordre des photos par glisser-déposer",
+                  "E-mail au notaire avec vendeurs et acquéreurs",
+                  "Pipeline : bouton « Arrêter » (rien n\u0027est supprimé), historique complet dans les fiches contact et bien",
+                  "Nouveaux documents : dossier de vente complet, identification client, déclarations LBC/FT, compromis prérempli (français seul fait foi)",
+                  "Estimation sur les seuls prix officiels de l\u0027Observatoire de l\u0027Habitat, mis à jour automatiquement",
+                  "Réseaux sociaux : « Classe énergétique : X », lien www.onebyrocha.lu, carrousel ONE",
+                  "Rappels terminés : dernier mois, « Voir plus ancien » et recherche ; export Excel protégé (Contacts seulement)",
+                  "iCloud : bouton « Choisir le dossier… » ; sauvegardes automatiques chiffrées"
+              ],
+    "downloadUrl":  "https://github.com/ChrisJAYQ7/one-app/releases/latest"
 }
